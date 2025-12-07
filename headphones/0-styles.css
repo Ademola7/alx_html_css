@@ -1,0 +1,140 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* FONT SETUP */
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("./fonts/SourceSansPro-Regular.otf") format("opentype");
+  font-weight: normal;
+}
+
+/* VARIABLES */
+:root {
+  --light-orange: #ff6565;
+  --white: #fff;
+  --black: #071629;
+
+  --font: "Source Sans Pro";
+  --fs-base: 1rem;
+  --fw-400: 400;
+  --fw-700: 700;
+}
+
+/* BODY */
+body {
+  font-family: var(--font);
+  font-size: var(--fs-base);
+  width: 100%;
+  min-height: 100vh;
+  color: var(--white);
+  text-align: center;
+}
+
+/* HERO BACKGROUND */
+.hero--intro {
+  background: url("images/headphones_hero_1.jpg") no-repeat center/cover;
+  width: 100%;
+  height: 100vh;
+  padding-top: 1.2rem;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 3rem;
+}
+
+/* LOGO */
+.logo img {
+  width: 10.5rem;
+}
+
+/* NAVIGATION */
+.nav--links {
+  display: flex;
+  gap: 2rem;
+  font-weight: var(--fw-700);
+}
+
+.nav--links a {
+  color: var(--white);
+}
+
+.nav--links a:hover {
+  color: var(--light-orange);
+}
+
+/* HERO SECTION */
+.hero--section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: calc(100vh - 90px);
+}
+
+.hero--section h1 {
+  font-size: 2rem;
+  font-weight: var(--fw-700);
+  margin-bottom: 0.3rem;
+}
+
+.hero--section h3 {
+  font-weight: var(--fw-700);
+}
+.cta--btn {
+  width: auto; /* stop full-width expansion */
+  display: inline-block; /* shrink to content */
+}
+/* CTA BUTTON */
+.cta--btn {
+  background-color: var(--light-orange-color);
+  color: var(--white-color);
+  border: none;
+  outline: none;
+  border-radius: 1.4rem;
+  text-transform: uppercase;
+  margin: 2rem 0 3rem 0;
+  padding: 1rem 2rem;
+  cursor: pointer;
+
+  width: auto;
+  display: inline-block;
+}
+
+.cta--btn:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+
+/* DESCRIPTION */
+.desc {
+  max-width: 40rem;
+  line-height: 1.6;
+  margin: 0 auto;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 480px) {
+  .nav--links {
+    display: none;
+  }
+
+  .hero--section h1,
+  .desc {
+    padding: 0 1rem;
+  }
+}
