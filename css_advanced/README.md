@@ -8,7 +8,7 @@ This project is a trial project after learning advanced CSS in the Alx Frontend 
 
 ## Live Demo
 
-http://127.0.0.1:8080/#
+http://127.0.0.1:5500//#
 
 ## Built With
 
@@ -17,7 +17,7 @@ http://127.0.0.1:8080/#
 
 ## Author
 
-Sadick Sulley — [GitHub link](https://github.com/Sulley-Sadick/alx_html_css/tree/main/css_advanced)
+Ademola Akinyandenu — [GitHub link](https://github.com/Ademola7/alx_html_css/)
 
 ## License
 
